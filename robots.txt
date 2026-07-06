@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bellissimo-halifax.pages.dev/sitemap.xml
